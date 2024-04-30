@@ -8,7 +8,7 @@ organization := "uk.gov.beis.digital"
 
 git.useGitDescribe in ThisBuild := true
 
-scalaVersion in ThisBuild := "2.11.8"
+scalaVersion in ThisBuild := "2.11.12"
 
 enablePlugins(PlayScala)
 disablePlugins(PlayLayoutPlugin)
